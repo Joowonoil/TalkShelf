@@ -85,7 +85,7 @@ TalkShelf has no analytics, no accounts and no server. Nothing you type or choos
 - If KakaoTalk starts refusing TalkShelf's answer, the strip shows KakaoTalk's built-in picture, and ads are still blocked.
 - If Kakao moves its ads to a different address, ads come back until TalkShelf is updated.
 
-**Is it allowed?** TalkShelf is an independent, free tool that runs only on your Mac. Using it may go against KakaoTalk's terms of service. You use it at your own risk.
+**Is it allowed?** TalkShelf is an independent, free tool that runs only on your Mac. Please use it at your own discretion.
 
 **Requirements:** macOS 26 or later (Apple silicon or Intel), and KakaoTalk for Mac.
 
