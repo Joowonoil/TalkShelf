@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf-1.0.0.dmg"><strong>macOS용 다운로드 (DMG)</strong></a>
+  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg"><strong>macOS용 다운로드 (DMG)</strong></a>
 </p>
 
 <p align="center">
@@ -33,6 +33,7 @@
 - **메모**: 140자까지, 길이에 맞춰 글자 크기가 맞춰져요
 - **그림**: PNG, JPEG, HEIC, 움직이는 GIF·WebP
 - **둘로 나누기**: 칸을 반으로 나눠 양쪽에 하나씩
+- **자동 업데이트**: 새 버전이 나오면 앱 안에서 바로 업데이트 (설정 → 업데이트)
 - 포인트 색 5가지, 글꼴 4가지, 시스템을 따르는 라이트·다크, 한국어·영어·일본어
 
 바꾼 내용은 30초 안에 카카오톡에 반영돼요. 카카오톡을 다시 켤 필요가 없어요.
@@ -73,7 +74,7 @@
 
 ## 개인정보
 
-통계 수집, 계정, 서버가 없어요. 입력하거나 고른 것은 내 맥 밖으로 나가지 않아요. 연결은 이 맥의 카카오톡에서 이 맥의 TalkShelf로 오는 것뿐이에요.
+통계 수집도 계정도 없어요. 입력하거나 고른 것은 내 맥 밖으로 나가지 않아요. 이 맥의 카카오톡과 TalkShelf 사이의 연결 말고는, 하루 한 번 ramterstudio.com에 새 버전이 있는지 확인하는 것뿐이에요. 설정 → 업데이트에서 끌 수 있어요.
 
 ## 자주 묻는 질문
 

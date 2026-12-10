@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf-1.0.0.dmg"><strong>Download for macOS (DMG)</strong></a>
+  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg"><strong>Download for macOS (DMG)</strong></a>
 </p>
 
 <p align="center">
@@ -33,6 +33,7 @@ KakaoTalk for Mac keeps a 400 × 100 strip at the bottom of its main window for 
 - **Note**: up to 140 characters; the text size adjusts to fit
 - **Picture**: PNG, JPEG, HEIC, or an animated GIF or WebP
 - **Two at once**: split the strip and choose a widget for each side
+- **Updates itself**: new versions install from inside the app (Settings → Updates)
 - Five accent colours, four typefaces, light and dark that follow the system, and English, Korean or Japanese
 
 Changes reach KakaoTalk within 30 seconds; you don't need to restart it.
@@ -73,7 +74,7 @@ Either choice removes the background helper and the certificate. Then delete Tal
 
 ## Privacy
 
-TalkShelf has no analytics, no accounts and no server. Nothing you type or choose leaves your Mac. The only connections are from KakaoTalk on this Mac to TalkShelf on this Mac.
+TalkShelf has no analytics and no accounts. Nothing you type or choose leaves your Mac. Besides KakaoTalk on this Mac talking to TalkShelf on this Mac, the only connection is a daily update check to ramterstudio.com, which you can turn off in Settings → Updates.
 
 ## FAQ
 

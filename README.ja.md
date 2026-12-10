@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf-1.0.0.dmg"><strong>macOS版をダウンロード (DMG)</strong></a>
+  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg"><strong>macOS版をダウンロード (DMG)</strong></a>
 </p>
 
 <p align="center">
@@ -33,6 +33,7 @@ Mac版カカオトークは、メインウィンドウの下部に広告用の�
 - **メモ**：140文字まで。長さに合わせて文字サイズが変わります
 - **画像**：PNG、JPEG、HEIC、動くGIF・WebP
 - **ふたつに分ける**：欄を半分に分けて左右に1つずつ
+- **自動アップデート**：新しいバージョンはアプリ内でそのまま更新（設定 → アップデート）
 - アクセントカラー5色、フォント4種類、システムに合わせたライト・ダーク、日本語・韓国語・英語
 
 変更は30秒以内にカカオトークに反映されます。カカオトークを再起動する必要はありません。
@@ -73,7 +74,7 @@ Mac版カカオトークは、メインウィンドウの下部に広告用の�
 
 ## プライバシー
 
-解析、アカウント、サーバはありません。入力したものや選んだものがMacの外に出ることはありません。接続は、このMacのカカオトークからこのMacのTalkShelfへのものだけです。
+解析もアカウントもありません。入力したものや選んだものがMacの外に出ることはありません。このMacのカカオトークとTalkShelfの間の接続のほかは、1日1回ramterstudio.comで新しいバージョンを確認するだけです。設定 → アップデートでオフにできます。
 
 ## よくある質問
 
