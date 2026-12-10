@@ -1,28 +1,37 @@
-<p align="center"><img src="assets/icon.png" width="128" height="128" alt="TalkShelfのアイコン"></p>
+<p align="center">
+  <img src="assets/icon.png" width="128" height="128" alt="TalkShelf">
+</p>
 
-# TalkShelf：Mac版カカオトークの広告欄に時計・カレンダー・メモを
-
-[English](README.md) · [한국어](README.ko.md) · **日本語**
+<h1 align="center">TalkShelf</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-macOS%2026+-000000?logo=apple" alt="macOS 26+">
-  <img src="https://img.shields.io/badge/Apple%20silicon%20%26%20Intel-universal-555555" alt="Universal">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest"><img src="https://img.shields.io/github/downloads/Joowonoil/TalkShelf/total?label=downloads&logo=github" alt="ダウンロード数"></a>
+  <strong>Mac版カカオトークの広告欄に時計・カレンダー・メモを ― メニューバーから</strong><br>
+  Mac版カカオトークは、メインウィンドウの下部に広告用の欄（400×100）を確保しています。TalkShelfはそこに広告が読み込まれないようにし、代わりに自分の時計・カレンダー・メモ・画像を置きます。Apple siliconとIntelのMacに対応しています。
 </p>
 
 <p align="center">
-  無料のメニューバーアプリです。<b>Kakao社とは関係のない非公式ツールで、同社が作成・承認したものではありません。</b>
+  <img src="https://img.shields.io/github/v/release/Joowonoil/TalkShelf?label=Latest%20Release&color=5B5BD6" alt="Latest Release">
+  <img src="https://img.shields.io/github/downloads/Joowonoil/TalkShelf/total?label=GitHub%20Downloads&color=green" alt="GitHub Downloads">
+  <img src="https://img.shields.io/badge/Price-Free-green" alt="Free">
+  <img src="https://img.shields.io/badge/Platform-macOS%2026.0+-blue" alt="Platform macOS 26.0+">
+  <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20%7C%20Intel-purple" alt="Apple Silicon and Intel">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg"><strong>macOS版をダウンロード (DMG)</strong></a>
+  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg">ダウンロード</a> · <a href="https://ramterstudio.com/talkshelf/ja/">ウェブサイト</a> · <a href="https://github.com/Joowonoil/TalkShelf/issues">お問い合わせ</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="ハムスターにごはん：GitHub Sponsorsで開発者を支援" height="74"></a>
+  <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="Feed the hamster: sponsor the developer on GitHub Sponsors" height="74"></a>
 </p>
 
-Mac版カカオトークは、メインウィンドウの下部に広告用の欄（400×100）を確保しています。TalkShelfはその欄に広告が読み込まれないようにし、代わりに自分で選んだものを置く棚にします。
+<p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a> · <b>日本語</b></p>
+
+> TalkShelfの公式配布・ドキュメント・お問い合わせ用リポジトリです。アプリは無料で、ソースコードは公開していません。
+>
+> TalkShelfはKakao社とは関係のない非公式ツールで、同社が作成・承認したものではありません。
+
+<p align="center"><img src="assets/promo-ja.jpg" alt="TalkShelf：広告の場所を、自分の棚に" width="880"></p>
 
 <p align="center"><img src="assets/banners-en.png" alt="表示例：時計、今月のカレンダー、時計とメモ、カレンダーと画像（ライト・ダーク）" width="860"></p>
 

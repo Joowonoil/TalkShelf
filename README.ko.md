@@ -1,28 +1,37 @@
-<p align="center"><img src="assets/icon.png" width="128" height="128" alt="TalkShelf 아이콘"></p>
+<p align="center">
+  <img src="assets/icon.png" width="128" height="128" alt="TalkShelf">
+</p>
 
-# TalkShelf: 맥 카카오톡 광고 칸에 시계·달력·메모를
-
-[English](README.md) · **한국어** · [日本語](README.ja.md)
+<h1 align="center">TalkShelf</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-macOS%2026+-000000?logo=apple" alt="macOS 26+">
-  <img src="https://img.shields.io/badge/Apple%20silicon%20%26%20Intel-universal-555555" alt="Universal">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest"><img src="https://img.shields.io/github/downloads/Joowonoil/TalkShelf/total?label=downloads&logo=github" alt="다운로드 수"></a>
+  <strong>맥 카카오톡 광고 칸에 시계·달력·메모를 — 메뉴바에서 바로</strong><br>
+  맥 카카오톡은 메인 창 맨 아래에 광고용 칸(400×100)을 두고 있어요. TalkShelf는 그 칸에 광고가 실리지 않게 막고, 대신 내 시계·달력·메모·그림을 올려 둬요. Apple 실리콘과 인텔 맥 모두 지원해요.
 </p>
 
 <p align="center">
-  무료 메뉴바 앱이에요. <b>카카오와 무관한 비공식 도구이며, 카카오가 만들거나 승인한 것이 아니에요.</b>
+  <img src="https://img.shields.io/github/v/release/Joowonoil/TalkShelf?label=Latest%20Release&color=5B5BD6" alt="Latest Release">
+  <img src="https://img.shields.io/github/downloads/Joowonoil/TalkShelf/total?label=GitHub%20Downloads&color=green" alt="GitHub Downloads">
+  <img src="https://img.shields.io/badge/Price-Free-green" alt="Free">
+  <img src="https://img.shields.io/badge/Platform-macOS%2026.0+-blue" alt="Platform macOS 26.0+">
+  <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20%7C%20Intel-purple" alt="Apple Silicon and Intel">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg"><strong>macOS용 다운로드 (DMG)</strong></a>
+  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg">다운로드</a> · <a href="https://ramterstudio.com/talkshelf/ko/">홈페이지</a> · <a href="https://github.com/Joowonoil/TalkShelf/issues">문의</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="햄스터에게 해바라기씨 사주기: GitHub Sponsors로 개발자 후원" height="74"></a>
+  <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="Feed the hamster: sponsor the developer on GitHub Sponsors" height="74"></a>
 </p>
 
-맥 카카오톡은 메인 창 맨 아래에 광고용 칸(400×100)을 두고 있어요. TalkShelf는 그 칸에 광고가 실리지 않게 막고, 대신 내가 고른 걸 올려 두는 선반으로 만들어요.
+<p align="center"><a href="README.md">English</a> · <b>한국어</b> · <a href="README.ja.md">日本語</a></p>
+
+> TalkShelf의 공식 배포·문서·문의 저장소예요. 앱은 무료이고 소스 코드는 공개하지 않아요.
+>
+> TalkShelf는 카카오와 무관한 비공식 도구이며, 카카오가 만들거나 승인한 것이 아니에요.
+
+<p align="center"><img src="assets/promo-ko.jpg" alt="TalkShelf: 광고 자리에, 내 선반을" width="880"></p>
 
 <p align="center"><img src="assets/banners-ko.png" alt="칸 예시: 시계, 이번 달 달력, 시계와 메모, 달력과 그림 (라이트·다크)" width="860"></p>
 

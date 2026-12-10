@@ -1,28 +1,37 @@
-<p align="center"><img src="assets/icon.png" width="128" height="128" alt="TalkShelf icon"></p>
+<p align="center">
+  <img src="assets/icon.png" width="128" height="128" alt="TalkShelf">
+</p>
 
-# TalkShelf: a clock, calendar or note in KakaoTalk for Mac's ad strip
-
-**English** · [한국어](README.ko.md) · [日本語](README.ja.md)
+<h1 align="center">TalkShelf</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/platform-macOS%2026+-000000?logo=apple" alt="macOS 26+">
-  <img src="https://img.shields.io/badge/Apple%20silicon%20%26%20Intel-universal-555555" alt="Universal">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest"><img src="https://img.shields.io/github/downloads/Joowonoil/TalkShelf/total?label=downloads&logo=github" alt="GitHub release downloads"></a>
+  <strong>A clock, calendar or note in KakaoTalk for Mac’s ad strip — right from the menu bar</strong><br>
+  KakaoTalk for Mac keeps a 400 × 100 strip at the bottom of its main window for ads. TalkShelf stops those ads from loading and puts your own clock, calendar, note or picture there instead. Universal app for Apple silicon and Intel Macs.
 </p>
 
 <p align="center">
-  An unofficial, free menu bar app. <b>Not affiliated with, endorsed by or connected to Kakao Corp.</b>
+  <img src="https://img.shields.io/github/v/release/Joowonoil/TalkShelf?label=Latest%20Release&color=5B5BD6" alt="Latest Release">
+  <img src="https://img.shields.io/github/downloads/Joowonoil/TalkShelf/total?label=GitHub%20Downloads&color=green" alt="GitHub Downloads">
+  <img src="https://img.shields.io/badge/Price-Free-green" alt="Free">
+  <img src="https://img.shields.io/badge/Platform-macOS%2026.0+-blue" alt="Platform macOS 26.0+">
+  <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20%7C%20Intel-purple" alt="Apple Silicon and Intel">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg"><strong>Download for macOS (DMG)</strong></a>
+  <a href="https://github.com/Joowonoil/TalkShelf/releases/latest/download/TalkShelf.dmg">Download</a> · <a href="https://ramterstudio.com/talkshelf/">Website</a> · <a href="https://github.com/Joowonoil/TalkShelf/issues">Issues</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/sponsors/Joowonoil"><img src="assets/sponsor-hamster.svg" alt="Feed the hamster: sponsor the developer on GitHub Sponsors" height="74"></a>
 </p>
 
-KakaoTalk for Mac keeps a 400 × 100 strip at the bottom of its main window for ads. TalkShelf stops those ads from loading and puts your own things on that shelf instead.
+<p align="center"><b>English</b> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
+
+> This is the official distribution, documentation and issue-tracking repository for TalkShelf. The app is free. Its source code is private.
+>
+> TalkShelf is unofficial and is not affiliated with, endorsed by or connected to Kakao Corp.
+
+<p align="center"><img src="assets/promo.jpg" alt="TalkShelf: your own shelf, where the ads were" width="880"></p>
 
 <p align="center"><img src="assets/banners-en.png" alt="Examples of the strip: clock, month calendar, clock with a note, calendar with a picture, in light and dark" width="860"></p>
 
